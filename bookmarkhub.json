@@ -1,21 +1,21 @@
 {
-  "version": "1.0.3",
   "uniqueId": "WpNTyu1yTU-WeUuuiJe9D",
+  "version": "1.0.3",
   "clientInfo": {
     "lastSyncedBy": "Chrome@mac",
-    "syncedAt": 1796956691888
+    "syncedAt": 1796956878120
   },
-  "sha": "52ac2684ad8d2c72ebbb1c4a6783bbb02ef0e441fcc6d99c6fa9b1b6b1682df8",
+  "sha": "cc6ca6ed2cc292c0f38923d36265c8998cda986a8259c741badc532de5ba81fc",
   "nodes": [
     {
       "id": "root_____bar",
       "title": "书签栏",
-      "dateModified": 1796794779140
+      "dateModified": 1691049023000
     },
     {
       "id": "root_____other",
       "title": "其他书签",
-      "dateModified": 1796794779140
+      "dateModified": 1796956749460
     }
   ]
 }
