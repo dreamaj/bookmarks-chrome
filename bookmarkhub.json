@@ -1,0 +1,21 @@
+{
+  "version": "1.0.3",
+  "uniqueId": "WpNTyu1yTU-WeUuuiJe9D",
+  "clientInfo": {
+    "lastSyncedBy": "Chrome@mac",
+    "syncedAt": 1796956691888
+  },
+  "sha": "52ac2684ad8d2c72ebbb1c4a6783bbb02ef0e441fcc6d99c6fa9b1b6b1682df8",
+  "nodes": [
+    {
+      "id": "root_____bar",
+      "title": "书签栏",
+      "dateModified": 1796794779140
+    },
+    {
+      "id": "root_____other",
+      "title": "其他书签",
+      "dateModified": 1796794779140
+    }
+  ]
+}
