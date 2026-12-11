@@ -3,14 +3,14 @@
   "version": "1.0.3",
   "clientInfo": {
     "lastSyncedBy": "Chrome@mac",
-    "syncedAt": 1796958919972
+    "syncedAt": 1796970544480
   },
-  "sha": "86cd9d268be6ea13a5a9fbc710c6ab7b970c6a7597a26e4464564b79527316bf",
+  "sha": "89fa940c7b12c33571e10d22799450c89b41479c2d396f5d0e42056d76e9e594",
   "nodes": [
     {
       "id": "root_____bar",
       "title": "书签栏",
-      "dateModified": 1796958394491,
+      "dateModified": 1796959456266,
       "children": [
         {
           "id": "A_9aZUSX_QFIc2icaFbiZ",
@@ -21,7 +21,7 @@
         {
           "id": "GHLk669DKxR63cTwSGoJs",
           "title": "日常工作",
-          "dateModified": 1796958725885,
+          "dateModified": 1796960924836,
           "children": [
             {
               "id": "4HBcnROWUwnWgX23IEMg8",
@@ -46,6 +46,55 @@
               "title": "会员及官方商城管理平台-生产",
               "dateModified": 1796958725885,
               "url": "https://wechatec.brand.wljhealth.com/xyzCommonFrame/tps5.html"
+            },
+            {
+              "id": "Vz4RBd9wcNV3eLBtZkvIJ",
+              "title": "云效-项目概览",
+              "dateModified": 1796959084907,
+              "url": "https://devops.aliyun.com/projex/project/32efa269d8407c2c522c58b967"
+            },
+            {
+              "id": "qOYRGg-VKIBhGY1dZ7230",
+              "title": "极目互动销售运营平台-测试",
+              "dateModified": 1796959375162,
+              "url": "https://jmmgr.kifa.site/#/Login"
+            },
+            {
+              "id": "FNRrjxCT9eexJnGkWFf4F",
+              "title": "包材厂端-测试",
+              "dateModified": 1796959397654,
+              "url": "https://jmpin.kifa.site/"
+            },
+            {
+              "id": "iFCDpbFZ_u6MdTB3UXLI5",
+              "title": "加多宝-测试",
+              "dateModified": 1796960915651,
+              "url": "https://jdb-dev-console.kifa.site/#/Shoppingmall/sku?id=M2604231119521"
+            }
+          ]
+        },
+        {
+          "id": "WANxge3qXJpAA5r0yGDKY",
+          "title": "天湖",
+          "dateModified": 1796960915651,
+          "children": [
+            {
+              "id": "quwVBYUbZ7tHvCHGbfK5S",
+              "title": "天湖啤酒分销系统 ",
+              "dateModified": 1796959456266,
+              "url": "https://tianhu-traceability.jmhd8.com/allsy-web/login"
+            },
+            {
+              "id": "ZGS0DS-csltKxes5MJzt-",
+              "title": "天湖分销前端",
+              "dateModified": 1796959481216,
+              "url": "https://tianhu-traceability.jmhd8.com/allsy-shop/disapp/login"
+            },
+            {
+              "id": "owkKFkOWcpW5Aab8znkwQ",
+              "title": "天湖追溯系统",
+              "dateModified": 1796959502946,
+              "url": "https://tianhu-traceability.jmhd8.com/trace-web/login"
             }
           ]
         }
@@ -54,7 +103,22 @@
     {
       "id": "root_____other",
       "title": "其他书签",
-      "dateModified": 1796957179196
+      "dateModified": 1796969217710,
+      "children": [
+        {
+          "id": "URJ5e9Kxyie08oLbcz4Zp",
+          "title": "其他",
+          "dateModified": 1796969226807,
+          "children": [
+            {
+              "id": "Gi8ANmDXhUPSzh8JYRBrZ",
+              "title": "真流放之路降临1.0_追猎从0到T15 - 飞书云文档",
+              "dateModified": 1796969217710,
+              "url": "https://wcnqq3i6j5ph.feishu.cn/slides/PBTRsC1JNl0kv1dajdzciZwonbs"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
