@@ -3,14 +3,53 @@
   "version": "1.0.3",
   "clientInfo": {
     "lastSyncedBy": "Chrome@mac",
-    "syncedAt": 1796957296662
+    "syncedAt": 1796958919972
   },
-  "sha": "9651754458ee4db4eb4ec5914cca07612df1dbfa4179cfc8152b47a3fdff7c0f",
+  "sha": "86cd9d268be6ea13a5a9fbc710c6ab7b970c6a7597a26e4464564b79527316bf",
   "nodes": [
     {
       "id": "root_____bar",
       "title": "书签栏",
-      "dateModified": 1796957122820
+      "dateModified": 1796958394491,
+      "children": [
+        {
+          "id": "A_9aZUSX_QFIc2icaFbiZ",
+          "title": "百度一下，你就知道",
+          "dateModified": 1796958131837,
+          "url": "https://www.baidu.com/"
+        },
+        {
+          "id": "GHLk669DKxR63cTwSGoJs",
+          "title": "日常工作",
+          "dateModified": 1796958725885,
+          "children": [
+            {
+              "id": "4HBcnROWUwnWgX23IEMg8",
+              "title": "首页 - 数云麒麟",
+              "dateModified": 1796957776715,
+              "url": "https://icrm.jdbchina.com/portal/#/home"
+            },
+            {
+              "id": "xw-Piqbep9S10FgC8w3xY",
+              "title": "会员及官方商城管理平台-cs",
+              "dateModified": 1796957980976,
+              "url": "https://wljcs.teller.cn/xyzCommonFrame/tps5.html"
+            },
+            {
+              "id": "cU3apHswCrWYODri78d4O",
+              "title": "极目互动销售运营平台-生产",
+              "dateModified": 1796958394491,
+              "url": "https://mgr.geement.com/#/accountManagement/accountList"
+            },
+            {
+              "id": "hDq5-TblzMDqzRrzwAWId",
+              "title": "会员及官方商城管理平台-生产",
+              "dateModified": 1796958725885,
+              "url": "https://wechatec.brand.wljhealth.com/xyzCommonFrame/tps5.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "root_____other",
