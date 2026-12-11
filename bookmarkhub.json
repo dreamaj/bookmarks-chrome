@@ -3,19 +3,19 @@
   "version": "1.0.3",
   "clientInfo": {
     "lastSyncedBy": "Chrome@mac",
-    "syncedAt": 1796956878120
+    "syncedAt": 1796957296662
   },
-  "sha": "cc6ca6ed2cc292c0f38923d36265c8998cda986a8259c741badc532de5ba81fc",
+  "sha": "9651754458ee4db4eb4ec5914cca07612df1dbfa4179cfc8152b47a3fdff7c0f",
   "nodes": [
     {
       "id": "root_____bar",
       "title": "书签栏",
-      "dateModified": 1691049023000
+      "dateModified": 1796957122820
     },
     {
       "id": "root_____other",
       "title": "其他书签",
-      "dateModified": 1796956749460
+      "dateModified": 1796957179196
     }
   ]
 }
